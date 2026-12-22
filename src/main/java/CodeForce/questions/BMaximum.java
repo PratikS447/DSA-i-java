@@ -1,4 +1,4 @@
-package CodeForce;
+package CodeForce.questions;
 
 import java.util.Arrays;
 
