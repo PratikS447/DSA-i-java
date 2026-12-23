@@ -1,4 +1,4 @@
-package org.example.Graph.BFS_AND_DFS_Question;
+package org.example.Graph.BFS;
 
 import java.util.LinkedList;
 import java.util.Queue;

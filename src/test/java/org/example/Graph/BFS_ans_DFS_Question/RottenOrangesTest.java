@@ -1,6 +1,6 @@
 package org.example.Graph.BFS_ans_DFS_Question;
 
-import org.example.Graph.BFS_AND_DFS_Question.Rotten_Oranges;
+import org.example.Graph.BFS.Rotten_Oranges;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;

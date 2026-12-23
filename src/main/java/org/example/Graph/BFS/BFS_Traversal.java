@@ -1,4 +1,4 @@
-package org.example.Graph.Traversal;
+package org.example.Graph.BFS;
 
 import java.util.ArrayList;
 import java.util.LinkedList;

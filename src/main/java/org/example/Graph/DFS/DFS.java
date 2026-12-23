@@ -1,4 +1,4 @@
-package org.example.Graph.Traversal;
+package org.example.Graph.DFS;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -1,5 +1,6 @@
 package org.example.Graph.Traversal;
 
+import org.example.Graph.DFS.DFS;
 import org.junit.jupiter.api.Test;
 
 import java.util.ArrayList;

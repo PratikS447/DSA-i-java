@@ -1,6 +1,6 @@
 package org.example.Graph.BFS_ans_DFS_Question;
 
-import org.example.Graph.BFS_AND_DFS_Question.Flood_Fill_Using_Dfs;
+import org.example.Graph.DFS.Flood_Fill_Using_Dfs;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 

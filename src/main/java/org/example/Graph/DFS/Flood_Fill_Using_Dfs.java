@@ -1,7 +1,4 @@
-package org.example.Graph.BFS_AND_DFS_Question;
-
-import java.util.ArrayList;
-import java.util.List;
+package org.example.Graph.DFS;
 
 public class Flood_Fill_Using_Dfs {
     public static int[][] flood_fill(int image[][], int sr, int sc, int color){

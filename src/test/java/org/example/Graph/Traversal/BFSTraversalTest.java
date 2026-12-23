@@ -1,5 +1,6 @@
 package org.example.Graph.Traversal;
 
+import org.example.Graph.BFS.BFS_Traversal;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
