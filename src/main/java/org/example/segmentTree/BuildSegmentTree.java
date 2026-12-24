@@ -1,4 +1,4 @@
-package org.example.segmenttree;
+package org.example.segmentTree;
 
 public class BuildSegmentTree {
     public void BuildTree(int arr[], int segment[], int i, int l, int r){

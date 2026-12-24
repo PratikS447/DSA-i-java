@@ -1,4 +1,4 @@
-package org.example.segmenttree;
+package org.example.segmentTree;
 
 public class RangeSumQuery {
 
